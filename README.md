@@ -1,3 +1,6 @@
+# BERKAS PRAKTIKUM
+https://github.com/silviyulia/Latihan2Web/blob/main/Praktikum2.docx
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
